@@ -29,7 +29,7 @@ The included report assets are an openly licensed reference. This repository doc
 |---|---|
 | [Power BI report](report/Adventure%20Works%20Project.pbix) | Interactive PBIX file for hands-on exploration |
 | [Project presentation](report/AdventureWorks_Dashboard_PPT.pptx) | Companion presentation |
-| [Learning guide](docs/LEARNING-GUIDE.md) | Suggested order for studying the report |
+| [Project report](docs/EXECUTIVE_SALES_PERFORMANCE_REPORT.docx) | Detailed report with contents, business context, data overview and analysis |\n| [Learning guide](docs/LEARNING-GUIDE.md) | Suggested order for studying the report |
 | [Project roadmap](docs/PROJECT-PLAN.md) | Inspection, learning, and documentation checklist |
 | [Source and licence](docs/ATTRIBUTION.md) | Source and licence information |
 | [Changelog](CHANGELOG.md) | Repository-level changes |
@@ -79,18 +79,6 @@ executive-sales-performance-dashboard/
 ├── LICENSE
 └── README.md
 ```
-
-## Current status
-
-- [x] PBIX and presentation added to the repository.
-- [x] Source and licence information documented.
-- [x] Repository learning guide and roadmap added.
-- [ ] Inspect the PBIX in Power BI Desktop.
-- [ ] Document the actual tables, relationships, and data grain.
-- [ ] Inventory and explain the DAX measures.
-- [ ] Verify key figures against the underlying data.
-- [ ] Capture genuine screenshots from the opened report.
-- [ ] Add original analysis and documented contributions.
 
 ## Project integrity
 
