@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Power BI · Sales Analytics · Executive Reporting</strong><br/>
-  A hands-on portfolio study of an interactive AdventureWorks sales dashboard.
+  An interactive sales analytics case study using the Adventure Works sample business dataset.
 </p>
 
 <p align="center">
@@ -11,11 +11,17 @@
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Documentation-0F766E" alt="Learning and documentation" />
 </p>
 
-## Overview
+## Business context
 
-This repository is a practical study space for understanding an executive-level sales reporting solution built with **Microsoft Power BI**. It brings the report files, project notes, and a structured learning roadmap together so the model, measures, report navigation, and analytical decisions can be examined systematically.
+**Adventure Works** is the sample company represented in the dataset used for this project. The dashboard explores its sales performance and turns business data into information that can support executive-level decision-making.
 
-The included dashboard is an existing openly licensed reference project. This repository focuses on organising the learning work, documenting what is understood, and recording any independently completed contributions. See [Source and licence](docs/ATTRIBUTION.md).
+This repository contains the Power BI report, its companion presentation, and documentation for understanding the data model, transformations, calculations, and business insights.
+
+## Project overview
+
+The goal of this project is to study and explain an executive sales reporting solution built with **Microsoft Power BI**. The report provides a starting point for exploring sales performance across products, customers, and territories.
+
+The included report assets are an openly licensed reference. This repository documents the learning process and any independently completed work. See [Source and licence](docs/ATTRIBUTION.md) for the required source and licence information.
 
 ## Project files
 
@@ -25,19 +31,18 @@ The included dashboard is an existing openly licensed reference project. This re
 | [Project presentation](report/AdventureWorks_Dashboard_PPT.pptx) | Companion presentation |
 | [Learning guide](docs/LEARNING-GUIDE.md) | Suggested order for studying the report |
 | [Project roadmap](docs/PROJECT-PLAN.md) | Inspection, learning, and documentation checklist |
-| [Source and licence](docs/ATTRIBUTION.md) | Upstream source and licence information |
+| [Source and licence](docs/ATTRIBUTION.md) | Source and licence information |
 | [Changelog](CHANGELOG.md) | Repository-level changes |
 
-## What to explore
+## Business questions to explore
 
-The upstream project describes an AdventureWorks sales report covering these areas:
+- How are overall sales performing?
+- Which products and product categories contribute most to sales?
+- Which territories generate the strongest results?
+- What patterns can be found in customer purchasing behaviour?
+- Which metrics should executives monitor when reviewing sales performance?
 
-- Executive summary and high-level sales performance
-- Geographic and territory analysis
-- Product-level performance
-- Customer-level insights
-
-These are descriptions from the source project's documentation. The report should be opened and checked in Power BI Desktop before treating individual measures, interactions, or results as independently validated.
+These are exploration questions, not claims about verified results. Open the report and validate its figures and calculations before drawing conclusions.
 
 ## Getting started
 
@@ -89,7 +94,7 @@ executive-sales-performance-dashboard/
 
 ## Project integrity
 
-The dashboard and presentation are included as an openly licensed reference for study. The source notice is retained in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md), and the applicable licence is in [LICENSE](LICENSE). Repository documentation and any future original work will be maintained separately from the upstream report assets.
+The dashboard and presentation are included as openly licensed reference materials for study. The applicable copyright and permission notice is preserved in [LICENSE](LICENSE), and source details are documented in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md). Repository documentation and future original work are maintained separately from the referenced report assets.
 
 ## Maintainer
 
