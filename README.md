@@ -1,108 +1,95 @@
 # Executive Sales Performance Dashboard
 
-**Portfolio project** | **Power BI executive reporting project** | **Status: Planned**
+A Power BI portfolio project built around the AdventureWorks sales-performance case study. The repository is being developed into a documented, interview-ready analytics project with a clear audit trail of source material, original contributions, metric definitions, and validation.
 
-## Executive Summary
+> **Current status: foundation and source review.** The upstream Power BI report has been identified, but the PBIX has not yet been imported into this repository or independently tested. Do not treat the planned enhancements below as completed features.
 
-An executive reporting solution planned to consolidate sales performance into a focused view of revenue trends, target attainment, regional contribution, and product performance.
+## Project objective
 
-> **Project status:** This repository currently documents the project scope and intended approach. The analysis/application, source data, results, and screenshots will be added as the work is completed. No findings or business impact are claimed at this stage.
+Create an executive reporting experience that helps leadership understand:
 
-## Business Context
+- How revenue, orders, profit, and returns are performing.
+- Which products and categories drive results.
+- How performance differs by territory and geography.
+- Which customer segments contribute most.
+- Where management should investigate changes or underperformance.
 
-Leadership teams need a consistent performance view that connects headline results with the dimensions behind them. Disconnected reports can make it difficult to identify where performance is changing and what requires follow-up.
+## Upstream reference project
 
-## Analytical / Development Objectives
+The starting reference is [AdventureWorks Sales Performance Dashboard Using Power BI](https://github.com/MohammedDrihmi/AdventureWorks-Sales-Performance-Dashboard-Using-Power-BI) by **Mohammed Drihmi**.
 
-- Create a consistent sales reporting model.
-- Define sales, target, variance, and growth measures where source fields permit.
-- Compare performance by period, region, channel, and product.
-- Design a concise report suitable for recurring management reviews.
+The upstream repository currently lists:
+- `Adventure Works Project.pbix` — Power BI report.
+- `AdventureWorks_Dashboard_PPT.pptx` — presentation.
+- `README.md` — project and report documentation.
+- `LICENSE` — MIT licence.
 
-## Key Business Questions
+The upstream README describes four report pages (Executive Summary, Map, Product Detail, Customer Detail), a star-schema model, and 40+ DAX calculated columns/measures. These are upstream-reported details and will be verified against the PBIX before being represented as validated features here.
 
-- What is the current sales performance for the selected period?
-- How does actual sales compare with target?
-- Which regions, channels, and products contribute most?
-- How has performance changed against the previous comparable period?
-- Where are the largest positive and negative variances?
+The upstream repository's MIT licence requires preservation of its copyright and permission notice in copies or substantial portions. See [LICENSE](https://github.com/MohammedDrihmi/AdventureWorks-Sales-Performance-Dashboard-Using-Power-BI/blob/main/LICENSE) and [ATTRIBUTION.md](docs/ATTRIBUTION.md).
 
-## Tools & Technology
+## Planned report experience
 
-`Power BI`  |  `Power Query`  |  `DAX`  |  `Data modelling`  |  `Executive reporting`
+1. **Executive Overview** — revenue, profit, orders, returns, period comparisons, and trend indicators.
+2. **Sales Performance** — monthly/quarterly trends, category mix, and growth analysis.
+3. **Geographic Performance** — territory and country comparisons with map-based exploration.
+4. **Product Analysis** — category, subcategory, and product-level performance.
+5. **Customer Insights** — customer segments, high-value customers, and contribution analysis.
+6. **Returns & Profitability** — return-rate patterns, gross margin, and product/territory impact.
 
-## Methodology
+The final page count and visuals will depend on what the source model and data can accurately support.
 
-- Inspect sales and target tables and confirm their respective grains.
-- Prepare and standardise source data in Power Query.
-- Create a model that supports consistent filtering across dimensions.
-- Develop DAX measures for actuals, targets, variance, and time comparisons where valid.
-- Build an executive overview with supporting detail pages and clear drill paths.
+## Planned improvements
 
-## KPI & Metric Framework
+- Refine the visual system: consistent typography, spacing, colour, page titles, and navigation.
+- Improve executive KPI hierarchy and comparison context.
+- Add clearly defined period-over-period and target measures only where valid source fields exist.
+- Add report tooltips, drill-through paths, and accessible labels where useful.
+- Review map configuration and custom-visual dependencies.
+- Validate DAX against independently calculated sample totals.
+- Document the model, Power Query steps, measures, assumptions, and limitations.
+- Capture genuine screenshots from the tested PBIX.
 
-The following measures are proposed for the project. Final definitions will be aligned with the selected dataset, business rules, and available fields.
+## Repository structure
 
-- Actual Sales: sum of the agreed sales amount field.
-- Target Attainment: actual sales divided by target; handle missing or zero targets.
-- Sales Variance: actual sales minus target.
-- Variance %: sales variance divided by target, where target is non-zero.
-- Period Growth: change against a comparable prior period, with the comparison period stated.
-
-## Planned Deliverables
-
-- Power Query preparation steps.
-- Documented data model and DAX measure definitions.
-- Executive overview and supporting sales analysis pages.
-- KPI glossary and report usage notes.
-
-## Quality Assurance & Validation
-
-- Check source totals and target coverage.
-- Validate date relationships and comparable-period logic.
-- Test slicers, cross-filtering, and drill-through behaviour.
-- Reconcile key measures with independently calculated samples.
-
-## How the Work Can Support Decisions
-
-- Prioritise management attention on material target gaps.
-- Investigate the dimensions contributing to changes in performance.
-- Use trend and contribution views to guide review discussions.
-
-## Proposed Repository Structure
-
-The structure below is a target organisation, not a claim that these files or folders already exist.
-
-```
+```text
 executive-sales-performance-dashboard/
-|-- data/                 # Source/sample data (only where redistribution is permitted)
-|-- analysis/             # Queries, notebooks, or analysis files
-|-- outputs/              # Final reports, exports, or screenshots
-|-- documentation/        # KPI definitions, data dictionary, and notes
-|-- README.md
+├── data/              # Only source/sample data that may legally be redistributed
+├── docs/
+│   ├── ATTRIBUTION.md
+│   └── PROJECT-PLAN.md
+├── report/            # PBIX and report-related assets (after import and validation)
+├── screenshots/       # Genuine screenshots captured from the finished report
+└── README.md
 ```
 
-## Development Roadmap
+Folders and deliverables will be added as work is completed; this structure is a plan, not a claim that all files currently exist.
 
-- Confirm sales and target data structure.
-- Prepare the model and KPI layer.
-- Build the executive report and test interactions.
-- Add verified insights and report screenshots after completion.
+## Tools and concepts
 
-## Project Notes
+- Power BI Desktop
+- Power Query (M)
+- DAX
+- Dimensional modelling / star schema
+- KPI design and data storytelling
+- Interactive report design
 
-- Dataset and source attribution will be documented when selected.
-- Any assumptions, exclusions, and data-quality limitations will be stated.
-- Results will be added only after they have been produced and validated.
-- Sensitive or restricted data will not be committed to this public repository.
+## Validation checklist
+
+- [ ] PBIX opens in Power BI Desktop without missing-file or source-path errors.
+- [ ] All four upstream pages render and interactions work.
+- [ ] Data model relationships and filter directions are inspected.
+- [ ] Power Query source paths and transformations are documented.
+- [ ] DAX measures are inventoried and their definitions understood.
+- [ ] KPI totals reconcile to source data.
+- [ ] Custom visuals and map dependencies are identified.
+- [ ] New or changed measures are tested against sample calculations.
+- [ ] Screenshots are captured from the actual validated report.
+
+## Project integrity
+
+This is an adapted learning and portfolio project based on an openly licensed upstream reference. The original creator and licence are credited. Any original changes made in this repository will be documented; upstream work will not be represented as independently created. Business findings will only be published after they have been checked against the report and data.
 
 ## Author
 
-**Mayank**
-
-- GitHub: [@Mayank422197](https://github.com/Mayank422197)
-- Portfolio: [mayank422197.github.io](https://mayank422197.github.io/)
-
----
-
-*This README will be updated as the project moves from planning to implementation and final analysis.*
+**Mayank** — [GitHub @Mayank422197](https://github.com/Mayank422197)
