@@ -1,95 +1,96 @@
 # Executive Sales Performance Dashboard
 
-A Power BI portfolio project built around the AdventureWorks sales-performance case study. The repository is being developed into a documented, interview-ready analytics project with a clear audit trail of source material, original contributions, metric definitions, and validation.
+<p align="center">
+  <strong>Power BI · Sales Analytics · Executive Reporting</strong><br/>
+  A hands-on portfolio study of an interactive AdventureWorks sales dashboard.
+</p>
 
-> **Current status: foundation and source review.** The upstream Power BI report has been identified, but the PBIX has not yet been imported into this repository or independently tested. Do not treat the planned enhancements below as completed features.
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-Report-F2C811?logo=powerbi&logoColor=111111" alt="Power BI report" />
+  <img src="https://img.shields.io/badge/Focus-Sales%20Analytics-2563EB" alt="Sales analytics" />
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Documentation-0F766E" alt="Learning and documentation" />
+</p>
 
-## Project objective
+## Overview
 
-Create an executive reporting experience that helps leadership understand:
+This repository is a practical study space for understanding an executive-level sales reporting solution built with **Microsoft Power BI**. It brings the report files, project notes, and a structured learning roadmap together so the model, measures, report navigation, and analytical decisions can be examined systematically.
 
-- How revenue, orders, profit, and returns are performing.
-- Which products and categories drive results.
-- How performance differs by territory and geography.
-- Which customer segments contribute most.
-- Where management should investigate changes or underperformance.
+The included dashboard is an existing openly licensed reference project. This repository focuses on organising the learning work, documenting what is understood, and recording any independently completed contributions. See [Source and licence](docs/ATTRIBUTION.md).
 
-## Upstream reference project
+## Project files
 
-The starting reference is [AdventureWorks Sales Performance Dashboard Using Power BI](https://github.com/MohammedDrihmi/AdventureWorks-Sales-Performance-Dashboard-Using-Power-BI) by **Mohammed Drihmi**.
+| Resource | Description |
+|---|---|
+| [Power BI report](report/Adventure%20Works%20Project.pbix) | Interactive PBIX file for hands-on exploration |
+| [Project presentation](report/AdventureWorks_Dashboard_PPT.pptx) | Companion presentation |
+| [Learning guide](docs/LEARNING-GUIDE.md) | Suggested order for studying the report |
+| [Project roadmap](docs/PROJECT-PLAN.md) | Inspection, learning, and documentation checklist |
+| [Source and licence](docs/ATTRIBUTION.md) | Upstream source and licence information |
+| [Changelog](CHANGELOG.md) | Repository-level changes |
 
-The upstream repository currently lists:
-- `Adventure Works Project.pbix` — Power BI report.
-- `AdventureWorks_Dashboard_PPT.pptx` — presentation.
-- `README.md` — project and report documentation.
-- `LICENSE` — MIT licence.
+## What to explore
 
-The upstream README describes four report pages (Executive Summary, Map, Product Detail, Customer Detail), a star-schema model, and 40+ DAX calculated columns/measures. These are upstream-reported details and will be verified against the PBIX before being represented as validated features here.
+The upstream project describes an AdventureWorks sales report covering these areas:
 
-The upstream repository's MIT licence requires preservation of its copyright and permission notice in copies or substantial portions. See [LICENSE](https://github.com/MohammedDrihmi/AdventureWorks-Sales-Performance-Dashboard-Using-Power-BI/blob/main/LICENSE) and [ATTRIBUTION.md](docs/ATTRIBUTION.md).
+- Executive summary and high-level sales performance
+- Geographic and territory analysis
+- Product-level performance
+- Customer-level insights
 
-## Planned report experience
+These are descriptions from the source project's documentation. The report should be opened and checked in Power BI Desktop before treating individual measures, interactions, or results as independently validated.
 
-1. **Executive Overview** — revenue, profit, orders, returns, period comparisons, and trend indicators.
-2. **Sales Performance** — monthly/quarterly trends, category mix, and growth analysis.
-3. **Geographic Performance** — territory and country comparisons with map-based exploration.
-4. **Product Analysis** — category, subcategory, and product-level performance.
-5. **Customer Insights** — customer segments, high-value customers, and contribution analysis.
-6. **Returns & Profitability** — return-rate patterns, gross margin, and product/territory impact.
+## Getting started
 
-The final page count and visuals will depend on what the source model and data can accurately support.
+1. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+2. Open `report/Adventure Works Project.pbix`.
+3. If Power BI prompts for credentials, missing sources, or unavailable custom visuals, inspect the source settings before changing anything.
+4. Explore the report pages, slicers, drill-through behaviour, and tooltip interactions.
+5. Use the [learning guide](docs/LEARNING-GUIDE.md) to inspect the data model, Power Query steps, and DAX measures.
+6. Record observations and independently verified findings in the documentation.
 
-## Planned improvements
+## Skills and concepts
 
-- Refine the visual system: consistent typography, spacing, colour, page titles, and navigation.
-- Improve executive KPI hierarchy and comparison context.
-- Add clearly defined period-over-period and target measures only where valid source fields exist.
-- Add report tooltips, drill-through paths, and accessible labels where useful.
-- Review map configuration and custom-visual dependencies.
-- Validate DAX against independently calculated sample totals.
-- Document the model, Power Query steps, measures, assumptions, and limitations.
-- Capture genuine screenshots from the tested PBIX.
+- Power BI Desktop
+- Data modelling and relationships
+- Power Query (M)
+- DAX measures and calculated columns
+- KPI interpretation
+- Sales, product, territory, and customer analysis
+- Executive reporting and data storytelling
 
-## Repository structure
+## Repository layout
 
 ```text
 executive-sales-performance-dashboard/
-├── data/              # Only source/sample data that may legally be redistributed
 ├── docs/
 │   ├── ATTRIBUTION.md
+│   ├── LEARNING-GUIDE.md
 │   └── PROJECT-PLAN.md
-├── report/            # PBIX and report-related assets (after import and validation)
-├── screenshots/       # Genuine screenshots captured from the finished report
+├── report/
+│   ├── Adventure Works Project.pbix
+│   └── AdventureWorks_Dashboard_PPT.pptx
+├── .gitignore
+├── CHANGELOG.md
+├── LICENSE
 └── README.md
 ```
 
-Folders and deliverables will be added as work is completed; this structure is a plan, not a claim that all files currently exist.
+## Current status
 
-## Tools and concepts
-
-- Power BI Desktop
-- Power Query (M)
-- DAX
-- Dimensional modelling / star schema
-- KPI design and data storytelling
-- Interactive report design
-
-## Validation checklist
-
-- [ ] PBIX opens in Power BI Desktop without missing-file or source-path errors.
-- [ ] All four upstream pages render and interactions work.
-- [ ] Data model relationships and filter directions are inspected.
-- [ ] Power Query source paths and transformations are documented.
-- [ ] DAX measures are inventoried and their definitions understood.
-- [ ] KPI totals reconcile to source data.
-- [ ] Custom visuals and map dependencies are identified.
-- [ ] New or changed measures are tested against sample calculations.
-- [ ] Screenshots are captured from the actual validated report.
+- [x] PBIX and presentation added to the repository.
+- [x] Source and licence information documented.
+- [x] Repository learning guide and roadmap added.
+- [ ] Inspect the PBIX in Power BI Desktop.
+- [ ] Document the actual tables, relationships, and data grain.
+- [ ] Inventory and explain the DAX measures.
+- [ ] Verify key figures against the underlying data.
+- [ ] Capture genuine screenshots from the opened report.
+- [ ] Add original analysis and documented contributions.
 
 ## Project integrity
 
-This is an adapted learning and portfolio project based on an openly licensed upstream reference. The original creator and licence are credited. Any original changes made in this repository will be documented; upstream work will not be represented as independently created. Business findings will only be published after they have been checked against the report and data.
+The dashboard and presentation are included as an openly licensed reference for study. The source notice is retained in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md), and the applicable licence is in [LICENSE](LICENSE). Repository documentation and any future original work will be maintained separately from the upstream report assets.
 
-## Author
+## Maintainer
 
-**Mayank** — [GitHub @Mayank422197](https://github.com/Mayank422197)
+Mayank · [GitHub profile](https://github.com/Mayank422197)
