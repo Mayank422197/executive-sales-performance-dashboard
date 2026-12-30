@@ -1,20 +1,10 @@
-# Upstream attribution and licence
+# Source and licence
 
-This project uses the following repository as an upstream reference:
+This repository includes an existing Power BI dashboard and companion presentation as reference materials for learning and analysis.
 
-- **Project:** AdventureWorks Sales Performance Dashboard Using Power BI
-- **Author:** Mohammed Drihmi
-- **Source:** https://github.com/MohammedDrihmi/AdventureWorks-Sales-Performance-Dashboard-Using-Power-BI
-- **Licence:** MIT (as included in the upstream repository)
+- **Reference project:** [AdventureWorks Sales Performance Dashboard Using Power BI](https://github.com/MohammedDrihmi/AdventureWorks-Sales-Performance-Dashboard-Using-Power-BI)
+- **Licence:** MIT
 
-The upstream repository's LICENSE file identifies copyright as:
+The original MIT copyright and permission notice is preserved in the repository's [LICENSE](../LICENSE) file. The MIT licence requires that this notice be included with copies or substantial portions of the licensed work.
 
-`Copyright (c) 2026 Mohammed Drihmi`
-
-The MIT licence permits use, copying, modification, distribution, sublicensing, and sale, provided the copyright and permission notice are included in copies or substantial portions.
-
-When importing or adapting the upstream PBIX, presentation, or substantial documentation, preserve the original LICENSE notice and keep this attribution available in the repository.
-
-## Adaptation record
-
-This repository is intended to document Mayank's own study, validation, and subsequent modifications. No claim is made that the upstream report was originally authored here. Specific changes will be recorded as they are completed and tested.
+The report and presentation should therefore be understood as referenced materials, not as assets originally created in this repository. Any independent analysis, documentation, or modifications added here should be clearly distinguished from those materials.
