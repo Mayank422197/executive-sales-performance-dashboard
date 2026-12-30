@@ -1,0 +1,21 @@
+# Power BI / Office temporary files
+~$*
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Local exports and working files
+*.csv
+*.xlsx
+*.xls
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
