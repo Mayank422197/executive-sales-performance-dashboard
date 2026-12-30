@@ -171,3 +171,4 @@ Be prepared to explain the business problem and intended dashboard audience; des
 - Power BI Desktop: https://www.microsoft.com/power-platform/products/power-bi/desktop
 
 This report is a separate explanatory document and does not replace the Power BI report or its source data.
+
